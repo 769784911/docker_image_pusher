@@ -1,7 +1,6 @@
 # 每行一个镜像： <源>/<镜像>:<tag>
 # 拉取后推送到 <ACR_REGISTRY>/<ACR_NAME_SPACE>/<镜像名:tag>
 # 注意：镜像名只保留最后一段（命名空间会丢）；同名不同源时自动加 命名空间_ 前缀
-
 emby/embyserver:latest
 linuxserver/qbittorrent:4.6.5
 deluan/navidrome:latest
@@ -23,3 +22,4 @@ klakegg/hugo:latest
 nastools/nastools:latest
 portainer/portainer-ce:latest
 xhofe/alist:latest
+hsuyelin/nas-tools:latest
