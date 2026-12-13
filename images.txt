@@ -1,3 +1,7 @@
+# 每行一个镜像： <源>/<镜像>:<tag>
+# 拉取后推送到 <ACR_REGISTRY>/<ACR_NAME_SPACE>/<镜像名:tag>
+# 注意：镜像名只保留最后一段（命名空间会丢）；同名不同源时自动加 命名空间_ 前缀
+
 emby/embyserver:latest
 linuxserver/qbittorrent:4.6.5
 deluan/navidrome:latest
@@ -10,7 +14,5 @@ postgres:16-alpine
 mzz2017/v2raya:v2.4.11
 imaliang/cloud-media-sync:latest
 amilys/embyserver:4.8.11.0
-postgres:16-alpine
 ghcr.io/flaresolverr/flaresolverr:latest
 leolitaly/avdb:latest
-crpi-xg6dfmt5h2etc7hg.cn-hangzhou.personal.cr.aliyuncs.com/cherry4nas/d2c:latest
