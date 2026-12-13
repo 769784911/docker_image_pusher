@@ -16,3 +16,10 @@ imaliang/cloud-media-sync:latest
 amilys/embyserver:4.8.11.0
 ghcr.io/flaresolverr/flaresolverr:latest
 leolitaly/avdb:latest
+dreamacro/clash-premium:latest
+jellyfin/jellyfin:latest
+iyuucn/iyuuplus:latest
+klakegg/hugo:latest
+nastools/nastools:latest
+portainer/portainer-ce:latest
+xhofe/alist:latest
